@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It’s a start - slower</title>
+
+    <meta name="description" content="Various notes and ideas.">
+    <meta name="author" content="Alexander Hagerman">
+
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://slower.earth/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="https://slower.earth/atom.xml">    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="stylesheet" href="/static/css/portfolio.css">
+    <link rel="stylesheet" href="/static/css/resume.css">
+
+    <link rel="icon" type="image/x-icon" href="/static/icons/favicon.ico">
+
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/blog/">Blog</a>
+            <a href="/programming/portfolio/">Portfolio</a>
+            <a href="/programming/resume/">Resume</a>
+            <a href="/lists/books/">Books</a>
+            <a href="/lists/podcast/">Podcast</a>
+            <a href="/lists/links/">Links</a>
+        </nav>
+    </header>
+
+    <main>
+        
+<article class="post">
+    <header>
+        <h1>It’s a start</h1>
+        
+        <time datetime="2026-12-26">
+            December 26, 2026
+        </time>
+        
+
+        
+        <div class="tags">
+            Tags:
+            
+            <a href="/tags/practices/">practices</a>
+            
+        </div>
+        
+
+        
+        <div class="categories">
+            Categories:
+            
+            <a href="/categories/programming/">programming</a>
+            
+        </div>
+        
+    </header>
+
+    <div class="content">
+        <p>I spent the last week catching up on podcasts, blogs, and books about working with AI, and now I'm ending 2026 thinking there is a lot left on the table. I've used AI and AI-adjacent tools at work since at least 2018, and the shift late in 2025 opened up this year's agentic workflows. Looking back, though, a lot of it felt like patchwork, speeding up one spot while creating bottlenecks elsewhere. I was hoping to hear stories or learn about projects/products that had closed this gap, but instead much of what I read and heard felt half-baked or like a cash grab, focused on going faster at one step at the cost of another, or kludging things with markdown instead of rethinking the SDLC as a whole.</p>
+<p>In my local experience, the process still feels a bit like bubblegum and duct tape. We pile markdown files (specs, architecture, definitions) into a repo and leave them to sit, using them like a point-in-time log that lacks context on how things change or the holistic state of the evolved system. We have agents write (ahem assist) these files which multiplies the number of pages without aligning the team (and sometimes just makes everything more complicated) leaving gaps in our mental models. Specs used to take enough time and effort that disagreements surfaced along the way. Now it's nearly free to generate text that looks right at first glance and gives an agent enough to take a swing, but leaves the work without a clear owner with a clear mental model for long-term coherence. My observation is that this is partially due to us bolting this on to Agile for AI+Agile (things like spec/intent driven development) rather than rethinking what the SDLC is in the age of AI.</p>
+<p>All that said, plenty of useful work is getting done right now. Across the field, teams are leaning on agents for rough prototypes, making sense of unfamiliar codebases, and knocking out small internal tools or glue work that used to sit on a backlog for weeks. My team and I experienced this many times in 2026, though looking back I can also see the silos and drift we created along the way. We were successful in the local work and improved our systems in a lot of ways. In 2027, I want to push on the incentives Agile promotes now that AI makes parts of the work cheap, and invest in the infrastructure and feedback loops that let us work differently. I want to figure out how to step back from those local wins and build a new holistic way of producing these systems.</p>
+    </div>
+</article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <a href="/me/">Alexander Hagerman</a>. All rights reserved.</p>
+        <p>
+            <a href="/feed.xml">RSS</a> |
+            <a href="/atom.xml">Atom</a>
+        </p>
+    </footer>
+
+    
+    <script src="/static/javascripts/mathjax.js"></script>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({ startOnLoad: true });
+    </script>
+    
+</body>
+</html>
